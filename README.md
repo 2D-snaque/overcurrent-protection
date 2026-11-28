@@ -2,7 +2,7 @@
 
 A protection board designed for the RoverX rover team. It detects overcurrent with an inline current sensor and trips using a control circuit built from discrete analog components.
 
-![Protection PCB](images/pcb.png)
+![Protection PCB](pcb.png)
 
 ## Overview
 The board senses current through an inline current sensor. The control logic is built from discrete analog parts (op-amps and BJTs) with no microcontroller, so the protection response does not depend on firmware. The circuit was simulated in LTspice and the board was laid out in KiCad.
